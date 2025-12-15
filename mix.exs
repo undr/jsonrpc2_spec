@@ -4,7 +4,7 @@ defmodule JSONRPC2.Spec.MixProject do
   def project do
     [
       app: :jsonrpc2_spec,
-      version: "0.1.0",
+      version: "0.1.1",
       elixir: "~> 1.18",
       start_permanent: Mix.env() == :prod,
       description: description(),
@@ -36,6 +36,7 @@ defmodule JSONRPC2.Spec.MixProject do
   # Run "mix help deps" to learn about dependencies.
   defp deps do
     [
+      {:telemetry, "~> 0.4 or ~> 1.0"},
       {:ex_doc, ">= 0.0.0", only: :dev, runtime: false}
     ]
   end
