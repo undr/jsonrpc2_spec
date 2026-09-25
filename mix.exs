@@ -4,7 +4,7 @@ defmodule JSONRPC2.Spec.MixProject do
   def project do
     [
       app: :jsonrpc2_spec,
-      version: "0.1.1",
+      version: "0.2.0",
       elixir: "~> 1.18",
       start_permanent: Mix.env() == :prod,
       description: description(),
